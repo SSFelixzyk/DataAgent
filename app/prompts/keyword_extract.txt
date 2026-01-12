@@ -1,0 +1,5 @@
+Extract key terms from the user query that might correspond to database tables or columns.
+Return ONLY a comma-separated list of keywords.
+
+Query: {question}
+Keywords:

@@ -1,0 +1,11 @@
+id,product_name,category,amount,region,sale_date
+1,Laptop Pro,Electronics,1200.00,North,2023-01-15
+2,Smartphone X,Electronics,800.00,South,2023-01-16
+3,Desk Chair,Furniture,150.00,East,2023-01-17
+4,Coffee Table,Furniture,200.00,West,2023-01-18
+5,Headphones,Electronics,100.00,North,2023-01-19
+6,Monitor 4K,Electronics,400.00,South,2023-01-20
+7,Sofa,Furniture,800.00,East,2023-01-21
+8,Mouse,Electronics,25.00,West,2023-01-22
+9,Keyboard,Electronics,50.00,North,2023-01-23
+10,Bookshelf,Furniture,120.00,South,2023-01-24

@@ -1,0 +1,24 @@
+# --- 数据集 ---
+*.bin
+*.pth
+*.log
+
+# 环境变量
+.env
+.env.example
+
+# --- Python 项目通用忽略配置 (强烈建议加上) ---
+# 字节码缓存 (这一项不忽略会很烦人)
+__pycache__/
+*.py[cod]
+
+# 虚拟环境 (如果你把 venv 建在项目里)
+.venv/
+venv/
+ENV/
+
+# Jupyter Notebook 的检查点
+.ipynb_checkpoints/
+
+# macOS 系统垃圾文件 (如果是 Mac 用户)
+.DS_Store

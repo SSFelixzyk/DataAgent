@@ -1,0 +1,9 @@
+Analyze the relationships between the following tables based on the schema and the user's request.
+Identify potential joins.
+
+Schema:
+{schema}
+
+Query: {question}
+
+Analysis:

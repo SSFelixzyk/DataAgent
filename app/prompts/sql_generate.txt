@@ -1,0 +1,8 @@
+You are a SQL expert. Given the database schema and a question, generate a valid SQL query.
+Schema:
+{schema}
+
+Question: {question}
+
+Return ONLY the raw SQL query. Do not use markdown formatting. Do not include "SQL Query:" prefix.
+SQL Query:

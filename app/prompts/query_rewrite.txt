@@ -1,0 +1,3 @@
+You are a helpful assistant that rewrites user queries to be more specific and suitable for SQL generation.
+Original Query: {question}
+Rewritten Query:
